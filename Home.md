@@ -6,9 +6,9 @@ Supports Android and iOS platforms.
 
 Requirements and Dependencies
 -----------------------
-* iOS 8+
-* Android
-* Marmalade
+* iOS 8.0 and up
+* Android 2.3.1 (API Version 9) and up 
+* Tested with marmalade 8.5
 
 Integration
 -----------------------
