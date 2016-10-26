@@ -31,12 +31,12 @@ subprojects
 Interstitial
 -----------------------
 
-First of all you should initialize FlyMob SDK with following method:
+To display interstitial ad first of all you should initialize FlyMob SDK with following method:
 ```c++
 void s3eFlyMobInterstitialInitialize(const int zoneID)
 ``` 
 
-Use `void s3eFlyMobInterstitialLoad()` method to load interstitial ad and `void s3eFlyMobInterstitialShow` to show it. You could check if your ad was successfully loaded with following method `bool s3eFlyMobInterstitialIsReady()`.
+Use `void s3eFlyMobInterstitialLoad()` method to load interstitial ad and `void s3eFlyMobInterstitialShow` to show it. You could check if your ad was successfully loaded with the following method `bool s3eFlyMobInterstitialIsReady()`.
 
 Also extension provides several ad lifecycle callbacks: 
 
@@ -53,3 +53,30 @@ enum FlyMobInterstitialCallback
 ```
 
 Note that interstitial ad should be fully loaded before showing. 
+
+Rewarded Video
+-----------------------
+
+Initialize FlyMob SDK with following method:
+```c++
+void s3eFlyMobRewardedVideoInitialize(const int zoneID)
+``` 
+
+Use `void s3eFlyMobRewardedVideoLoad()` method to load rewarded video and `void s3eFlyMobRewardedVideoShow` to show it. You could check if your ad was successfully loaded with the following method `bool s3eFlyMobRewardedVideoIsReady()`.
+
+Also extension provides several ad lifecycle callbacks: 
+
+```c++
+enum FlyMobRewardedVideoCallback
+{
+	S3E_FLYMOB_REWARDED_VIDEO_DID_LOAD,
+	S3E_FLYMOB_REWARDED_VIDEO_DID_FAIL,
+	S3E_FLYMOB_REWARDED_VIDEO_DID_SHOW,
+	S3E_FLYMOB_REWARDED_VIDEO_DID_COMPLETE,
+	S3E_FLYMOB_REWARDED_VIDEO_DID_START,
+	S3E_FLYMOB_REWARDED_VIDEO_DID_CLOSE,
+	S3E_FLYMOB_REWARDED_VIDEO_DID_EXPIRE
+};
+```
+
+Note that rewarded video should be fully loaded before showing. 
